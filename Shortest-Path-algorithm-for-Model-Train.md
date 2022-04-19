@@ -17,8 +17,6 @@ One feature of the software is computing the shortest path for a train to go fro
 Each node represents a block or a turnout in a model train layout.
 
 
-## Example 1
-
 Let’s use the following graph to illustrate how Dijkstra works: let’s start with node A. All the distances between the nodes are indicated in black.
 
 ![alt_text](images/image2.png "image_tooltip")
