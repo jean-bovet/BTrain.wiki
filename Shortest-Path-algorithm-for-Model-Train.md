@@ -1,7 +1,4 @@
-# Shortest Path algorithm for Model Train
-
 In this document, we describe the use of Dijkstra’s algorithm to find the shortest path between two stations in a model train layout.
-
 
 # Introduction
 
